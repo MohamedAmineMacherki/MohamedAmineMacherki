@@ -17,6 +17,23 @@ Based in Tunis, Tunisia. **Open to master's and PhD positions, and research role
 </tr>
 </table>
 
+## Main projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MohamedAmineMacherki/biosignal-toolkit"><b>biosignal-toolkit</b></a><br>
+A Python library for ECG, PPG and heart rate variability: a full Pan–Tompkins QRS detector written from the 1985 paper, signal quality indices, HRV (time, frequency, entropy, DFA), pulse arrival time and ECG-derived respiration. 47 unit tests, run by GitHub Actions on every push. An ablation study shows which rules of the algorithm matter in noise.<br><br>
+<a href="https://github.com/MohamedAmineMacherki/biosignal-toolkit"><img src="https://raw.githubusercontent.com/MohamedAmineMacherki/biosignal-toolkit/main/figures/toolkit_2_ablation.png" alt="Pan-Tompkins ablation under noise"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MohamedAmineMacherki/cardiovascular-simulator"><b>cardiovascular-simulator</b></a><br>
+A closed-loop model of the heart and circulation: time-varying elastance chambers, valves, systemic and pulmonary Windkessels. It reproduces Frank–Starling and the heart-rate limit, simulates heart failure, hypertension and aortic stenosis, and recovers contractility from a virtual vena cava occlusion. 19 physics and physiology tests.<br><br>
+<a href="https://github.com/MohamedAmineMacherki/cardiovascular-simulator"><img src="https://raw.githubusercontent.com/MohamedAmineMacherki/cardiovascular-simulator/main/figures/sim_2_pv_loops.png" alt="Pressure-volume loops of five simulated hearts"></a>
+</td>
+</tr>
+</table>
+
 ## Biomedical projects
 
 Every project uses public data, runs with one command, and reports its limitations.
@@ -53,7 +70,7 @@ Every project uses public data, runs with one command, and reports its limitatio
 
 ## Skills
 
-Python · NumPy · SciPy · pandas · scikit-learn · scikit-image · NeuroKit2 · WFDB (PhysioNet) · Matplotlib · signal processing · image processing · Java · Kotlin · Spring Boot · Angular · Git
+Python · NumPy · SciPy · pandas · scikit-learn · scikit-image · NeuroKit2 · WFDB (PhysioNet) · Matplotlib · pytest · GitHub Actions · signal processing · image processing · physiological modelling (ODEs) · Java · Kotlin · Spring Boot · Angular · Git
 
 ## Writing
 
