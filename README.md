@@ -4,6 +4,8 @@ Telecommunications engineer (ENET'Com Sfax, 2023) moving into **biomedical engin
 
 Based in Tunis, Tunisia. **Open to master's and PhD positions, and research roles, in biomedical engineering.**
 
+[![Medium](https://img.shields.io/badge/Medium-articles-black?logo=medium)](https://medium.com/@mohamedamine.macherki) [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?logo=linkedin)](https://www.linkedin.com/in/mohamed-amine-macherki-b62a65200/) [![Email](https://img.shields.io/badge/Email-IEEE-00629B)](mailto:mohamedamine.macherki@ieee.org)
+
 <table>
 <tr>
 <td width="33%"><a href="https://github.com/MohamedAmineMacherki/retina-vessel-analysis"><img src="https://raw.githubusercontent.com/MohamedAmineMacherki/retina-vessel-analysis/main/figures/retina_1_vessels.png" alt="Retinal vessel segmentation"></a></td>
@@ -84,3 +86,4 @@ Arabic (native) · French · English · German (telc B2)
 
 - Email: [mohamedamine.macherki@ieee.org](mailto:mohamedamine.macherki@ieee.org)
 - LinkedIn: [Mohamed Amine Macherki](https://www.linkedin.com/in/mohamed-amine-macherki-b62a65200/)
+- Medium: [@mohamedamine.macherki](https://medium.com/@mohamedamine.macherki)
